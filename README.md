@@ -14,7 +14,3 @@
 - HTML5
 - CSS3
 - VsCode
-
-<h3>Prerequisites</h3>
-
-- [Git 2](https://github.com)
