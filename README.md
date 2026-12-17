@@ -1,4 +1,4 @@
-<h1 align="center" style="font-weight: bold;">Desafio TRILHAS: Portifólio</h1>
+<h1 align="center" style="font-weight: bold;">Desafio TRILHAS: Portifólio📓</h1>
 
 <p align="center">
  <a href="#tech">Technologies</a> • 
@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-    <b>Sistema de gestão de gamers, criação de times e manipulação de pontos. Criado como atividade do curso de javascript do programa TRILHAS2026</b>
+    <b>Portifólio desenvolvido como primeiro desafio do programa TRILHAS2026</b>
 </p>
 
 <h2 id="technologies">💻 Technologies</h2>
